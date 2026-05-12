@@ -1,0 +1,1 @@
+print("Laskin v1.0")
